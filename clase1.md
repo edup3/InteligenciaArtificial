@@ -30,15 +30,15 @@ Al finalizar la actividad, los estudiantes deberán ser capaces de:
 
 ## 1. Nombre del Space
 
-**Nombre:**
+**Nombre:** 🎨 Omni Editor 2.0
 
-**Enlace:**
+**Enlace:** https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor
 
 ------------------------------------------------------------------------
 
 ## 2. ¿Qué hace el agente?
 
-Describa en dos o tres líneas cuál es la función del sistema.
+El agente es un editor de imagenes con capacidad de editar una imagen o varias al tiempo, generar imagenes a partir de texto, mejorar resoluciones y remover marcas de agua.
 
 ------------------------------------------------------------------------
 
@@ -46,10 +46,19 @@ Describa en dos o tres líneas cuál es la función del sistema.
 
   Elemento          Respuesta
   ----------------- ----------------------------------------------------
-  **Performance**   ¿Qué significa que el agente haga bien su trabajo?
-  **Environment**   ¿Con qué interactúa el agente?
-  **Actuators**     ¿Qué acciones produce?
-  **Sensors**       ¿Qué información recibe como entrada?
+  **Performance**  
+  ¿Qué significa que el agente haga bien su trabajo? 
+  Que retorne la imagen requerida por el prompt del usuario satisfactoriamente, la velocidad en la cual procesa las imagenes.
+  **Environment**   
+  ¿Con qué interactúa el agente?
+  Página web en la que esta hosteado, input del usuario(imagenes y texto)
+  **Actuators**     
+  ¿Qué acciones produce?
+  
+  
+  **Sensors**       
+  ¿Qué información recibe como entrada?
+  Prompts de texto e imagenes.
 
 ------------------------------------------------------------------------
 
@@ -59,13 +68,13 @@ Complete la siguiente tabla y justifique brevemente cada respuesta.
 
   Propiedad      Clasificación     Justificación
   -------------- ----------------- ---------------
-  Observable     Total / Parcial   
-  Determinista   Sí / No           
-  Episódico      Sí / No           
-  Estático       Sí / No           
-  Discreto       Sí / No           
-  Conocido       Sí / No           
-
+  Observable     Total              El agente tiene acceso a la información o contexto completo al necesitar solo la imagen a editar y un prompt.
+  Determinista   No                 Para una misma imagen y un mismo prompt el resultado puede ser diferente.
+  Episódico      Sí                 Cada interaccion con el agente es independiente de la anterior.
+  Estático       Sí                 El entorno se mantiene estable.
+  Discreto       Sí                 Una vez completada la tarea, el agente pierde el contexto de la interacción pasada.
+  Conocido       No                 EL agente no da explicación de su razonamiento.
+    
 ------------------------------------------------------------------------
 
 ## 5. ¿Qué tipo de programa de agente creen que es?
@@ -78,8 +87,7 @@ Seleccione la opción que consideren más adecuada y explique por qué.
 -   Agente basado en utilidad
 -   Agente con aprendizaje
 
-> **Importante:** No existe una única respuesta correcta. Lo importante
-> es justificar la elección a partir del comportamiento observado.
+**Agente de reflejo simple:** Ya que no reflexiona sobre el entorno, solo refleja en la imagen generada lo que le fue pedido por el usuario.
 
 ------------------------------------------------------------------------
 
