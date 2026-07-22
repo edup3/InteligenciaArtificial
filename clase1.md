@@ -107,8 +107,11 @@ Después de las presentaciones, discutiremos preguntas como:
 
 Encuentre un Space que pueda clasificarse como:
 
-1.  **Totalmente observable, determinista y episódico.**
-2.  **Parcialmente observable, estocástico y secuencial.**
+1.  **Totalmente observable, determinista y episódico.** https://huggingface.co/spaces/baidu/Unlimited-OCR
+    Es un extractor de texto de archivos PDF por lo que su entorno solo es el archivo PDF, siempre da el mismo resultado y no necesita guardar contexto a traves de diferentes tareas.
+2.  **Parcialmente observable, estocástico y secuencial.** https://huggingface.co/spaces/sensenova/SenseNova-Vision
+    Analizador de imagenes, por lo tanto no siempre tiene toda la informacion del entorno para analizar correctamente, lo que puede causar resultados variables y permite ajustar los resultados a traves de prompts              manteniendo el contexto.
+   
 
 Justifique su respuesta.
 
